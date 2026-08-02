@@ -63,4 +63,6 @@ data/                  -- The raw Kaggle CSV
 ```
 
 
-![Result from ON db-fiddle](image.png)
+![Customer row](image.png)
+![Account row](image-1.png)
+![Transaction row](image-2.png)
