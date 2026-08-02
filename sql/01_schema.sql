@@ -34,7 +34,6 @@ CREATE TABLE accounts (
     date_opened     DATE NOT NULL DEFAULT CURRENT_DATE
 );
 
-
 -- Table: transactions
 -- Each transaction belongs to exactly one account (FK -> accounts)
 
