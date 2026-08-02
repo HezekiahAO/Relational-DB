@@ -13,9 +13,6 @@
 --      relationship).
 
 
--- Customers (16 records) -- age & occupation are real CSV values;
--- name/email are synthesized since the source data has none.
-
 INSERT INTO customers (full_name, email, age, occupation) VALUES
 ('Alice Turner',     'alice.turner0@email.com',     70, 'Doctor'),
 ('John Mensah',      'john.mensah1@email.com',      68, 'Doctor'),
